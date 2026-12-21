@@ -122,6 +122,7 @@ Didn't find what you need above? These are the libraries where the entries on th
 - [RoutineHub](https://routinehub.co) - The largest community library for discovering and sharing Apple Shortcuts.
 - [MacStories Shortcuts Archive](https://www.macstories.net/shortcuts/) - 300+ curated, tested Shortcuts maintained by the MacStories team.
 - [Automators Talk](https://talk.automators.fm) - Forum and podcast community dedicated to Shortcuts and macOS/iOS automation.
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 
 ## Guides from MacNative
 
